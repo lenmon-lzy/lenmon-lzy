@@ -1,8 +1,5 @@
-<div style="text-align: center; font-size: 2em; color: deepskyblue;">
-人间拾荒
-</div>
-
-
+# 🌈 人间拾荒 🌈
+</br>
 
 [![modern java](https://img.shields.io/badge/code-Modern%20Java-blue)](https://learn.microsoft.com/zh-cn/cpp/cpp/welcome-back-to-cpp-modern-cpp) 
 ![](https://img.shields.io/badge/讨厌-冷暴力-yellow) 
